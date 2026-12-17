@@ -1,0 +1,11 @@
+Quran recitation model for the Radd app
+
+This repository publishes one file, ggml-quran-q5_0.bin, in the release quran-whisper-v1.
+
+It is a converted copy of "whisper-base-ar-quran" by Tarteel
+(https://huggingface.co/tarteel-ai/whisper-base-ar-quran), licensed under the
+Apache License, Version 2.0. Its weights come from OpenAI Whisper (MIT).
+
+Changes: the original weights were converted once to the ggml format with the
+whisper.cpp conversion script and quantized to q5_0. The weights were not trained
+further or otherwise changed.
